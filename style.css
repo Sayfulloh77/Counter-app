@@ -1,0 +1,41 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    display: flex;
+}
+.container {
+    text-align: center;
+}
+
+.buttons {
+    gap: 20px;
+    display: flex;
+    margin-top: 20px;
+}
+.container #countLabel {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 8em;
+    font-weight: 600;
+}
+.container button {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(135deg, gray, black);
+    color: white;
+    cursor: pointer;
+}
+.container button:hover {
+    background: linear-gradient(135deg, rgb(51, 50, 50), rgb(32, 31, 31));
+}
+.container button:active {
+    box-shadow: 0 0 0 4;
+}
